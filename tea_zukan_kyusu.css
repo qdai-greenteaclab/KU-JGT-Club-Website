@@ -1,0 +1,256 @@
+@charset "UTF-8";
+/* サブページ（About us系・入部・FAQ・レポート等）共通スタイル。
+   ヘッダー/フッター/ハンバーガーメニューは toppage.css を流用する。 */
+
+.zukan-kyusu .history{
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #0d6828;
+  border-bottom: dashed 2px #aedebd;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.zukan-kyusu .history-link{
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #0d6828;
+  border-bottom: dashed 2px #aedebd;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.5rem;
+  text-decoration: underline;
+}
+
+.zukan-kyusu .history-link:hover {
+  color:#754f17
+}
+
+.zukan-kyusu .history::before {
+  content: "🕰️";
+}
+
+.zukan-kyusu .history-link::before {
+  content: "🕰️";
+}
+
+.zukan-kyusu .feature{
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #0d6828;
+  border-bottom: dashed 2px #aedebd;
+  padding-bottom: 1.0rem;
+  margin-bottom: 0.5rem;
+}
+
+.zukan-kyusu .feature-link{
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #0d6828;
+  border-bottom: dashed 2px #aedebd;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.5rem;
+  text-decoration: underline;
+}
+
+.zukan-kyusu .feature-link:hover {
+  text-decoration: underline;
+  color:#754f17
+}
+
+.zukan-kyusu .feature::before {
+  content: "🫖";
+}
+
+.zukan-kyusu .feature-link::before {
+  content: "🫖";
+}
+
+.zukan-kyusu .colection-link{
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #0d6828;
+  border-bottom: dashed 2px #aedebd;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.5rem;
+  text-decoration: underline;
+}
+
+.zukan-kyusu .colection-link:hover {
+  color:#754f17
+}
+
+.zukan-kyusu .colection-link::before {
+  content: "📸";
+}
+
+.zukan-kyusu .feature-function-link{
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #0d6828;
+  padding-bottom: 0.6rem;
+  text-decoration: none;
+}
+
+.zukan-kyusu .feature-link_h2{
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #0d6828;
+  padding-bottom: 0.6rem;
+  text-decoration: none;
+}
+
+.zukan-kyusu .feature-function-link:hover {
+  text-decoration: underline;
+  color:#754f17
+}
+
+.zukan-kyusu .feature-link_h2:hover {
+  text-decoration: underline;
+  color:#754f17
+}
+
+.zukan-kyusu .feature-function-link::before {
+  content: "⚙️";
+}
+
+.zukan-kyusu .feature-function{
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #0d6828;
+  border-bottom: dashed 2px #aedebd;
+  padding-bottom: 0.2rem;
+  padding-block: 0.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.zukan-kyusu .feature-function::before {
+  content: "⚙️";
+}
+
+.zukan-kyusu .feature-function_h4{
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.0rem;
+  font-weight: bold;
+  color: #0d6828;
+  border-bottom: dashed 2px #c3ff74;
+  padding-bottom: 0.2rem;
+  padding-block: 0.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.zukan-kyusu .feature-art-link{
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #0d6828;
+  padding-bottom: 0.6rem;
+  text-decoration: none;
+}
+
+.zukan-kyusu .feature-art-link:hover {
+  text-decoration: underline;
+  color:#754f17
+}
+
+.zukan-kyusu .feature-art-link::before {
+  content: "🖌️";
+}
+
+.zukan-kyusu .feature-art{
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #0d6828;
+  text-decoration: none;
+}
+
+.zukan-kyusu .feature-art::before {
+  content: "🖌️";
+}
+
+.zukan-kyusu .gallery {
+  display: flex;
+  gap: 1rem;
+}
+
+.zukan-kyusu .image_1 img {
+  width: 8rem;
+  height: 8rem;
+  object-fit: cover;
+  border-radius: 20%;
+  flex-shrink: 0;
+}
+
+.zukan-kyusu .image_feature_1 img {
+  width: 32rem;
+  height: 16rem;
+  object-fit: cover;
+  border-radius: 10%;
+  flex-shrink: 0;
+}
+
+.zukan-kyusu .image_feature_2 img {
+  width: 16rem;
+  height: 16rem;
+  object-fit: cover;
+  border-radius: 10%;
+  flex-shrink: 0;
+}
+
+.zukan-kyusu .image_feature_3 img {
+  width: 24rem;
+  height: 24rem;
+  object-fit: cover;
+  border-radius: 10%;
+  flex-shrink: 0;
+}
+
+.zukan-kyusu html {
+  scroll-behavior: smooth;
+}
+
+.zukan-kyusu h2[id] {
+  scroll-margin-top: 80px; /* ヘッダーの高さ分 */
+}
+
+.zukan-kyusu .underline {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #0d6828;
+  border-bottom: dashed 2px #aedebd;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.5rem;
+}

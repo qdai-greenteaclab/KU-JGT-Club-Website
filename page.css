@@ -114,6 +114,13 @@
   margin: 0;
 }
 
+.pj-icon {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 0.6rem;
+  line-height: 1;
+}
+
 .faq-list {
   display: flex;
   flex-direction: column;
@@ -680,4 +687,44 @@
 
 .back-link:hover {
   text-decoration: underline;
+}
+
+.vision-banner {
+  background-color: #0d3d08;
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.vision-banner .vision-icon {
+  font-size: 2.2rem;
+  margin: 0 0 0.6rem 0;
+  line-height: 1;
+}
+
+.vision-banner .vision-main {
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 0 0 0.8rem 0;
+  line-height: 1.5;
+}
+
+.vision-banner .vision-sub {
+  color: #c8e6c9;
+  font-size: 1rem;
+  margin: 0;
+  line-height: 1.8;
+}
+
+.statement-box {
+  background-color: #f5faf3;
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  font-weight: bold;
+  color: #0d6828;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
 }

@@ -234,7 +234,7 @@
   margin-bottom: 1.5rem;
 }
 
-.zukan-kyusu .colection-link{
+.zukan-kyusu .collection-link{
   display: flex;
   align-items: center;
   gap: 0.6rem;
@@ -247,11 +247,11 @@
   text-decoration: underline;
 }
 
-.zukan-kyusu .colection-link:hover {
+.zukan-kyusu .collection-link:hover {
   color:#754f17
 }
 
-.zukan-kyusu .colection-link::before {
+.zukan-kyusu .collection-link::before {
   content: "📸";
 }
 

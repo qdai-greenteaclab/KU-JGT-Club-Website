@@ -77,27 +77,6 @@
   content: "🫖";
 }
 
-.zukan-kyusu .colection-link{
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  font-size: 1.4rem;
-  font-weight: bold;
-  color: #0d6828;
-  border-bottom: dashed 2px #aedebd;
-  padding-bottom: 0.6rem;
-  margin-bottom: 1.5rem;
-  text-decoration: underline;
-}
-
-.zukan-kyusu .colection-link:hover {
-  color:#754f17
-}
-
-.zukan-kyusu .colection-link::before {
-  content: "📸";
-}
-
 .zukan-kyusu .feature-function-link{
   display: flex;
   align-items: center;
@@ -253,4 +232,42 @@
   border-bottom: dashed 2px #aedebd;
   padding-bottom: 0.6rem;
   margin-bottom: 1.5rem;
+}
+
+.zukan-kyusu .colection-link{
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #0d6828;
+  border-bottom: dashed 2px #aedebd;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.5rem;
+  text-decoration: underline;
+}
+
+.zukan-kyusu .colection-link:hover {
+  color:#754f17
+}
+
+.zukan-kyusu .colection-link::before {
+  content: "📸";
+}
+
+.zukan-kyusu .collection{
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #0d6828;
+  border-bottom: dashed 2px #aedebd;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.5rem;
+  text-decoration: none;
+}
+
+.zukan-kyusu .collection::before {
+  content: "📸";
 }
